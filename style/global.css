@@ -1,0 +1,32 @@
+@import url(https://api.fontshare.com/v2/css?f[]=plus-jakarta-sans@200,201,300,301,400,401,500,501,600,601&display=swap>);
+
+:root {
+  /* Font Family */
+  --font: "Plus Jakarta Sans", sans-serif;
+
+  /* Font weight */
+
+  --font-light: 200;
+  --reg: 400;
+  --font-md: 600;
+  --font-semi: 700;
+  --font-bold: 800;
+
+  /* Font-size */
+  --text-p: 0.8rem;
+  --text-body: 1rem;
+  --text-h3: 1.5rem;
+  --text-h2: 2.5rem;
+  --text-h1: 4rem;
+  --text-display: 6rem;
+
+  /* Spacing */
+  --padding-xs: 5px 15px;
+  --padding-sm: 10px 20px;
+  --padding-md: 15px 25px;
+  --padding-lg: 20px 30px;
+  /* Border */
+  --radius-sm: 10px;
+  --radius-md: 20px;
+  --radius-lg: 30px;
+}

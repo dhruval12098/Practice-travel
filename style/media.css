@@ -1,0 +1,171 @@
+@media screen and (max-width: 600px) {
+  nav .hamburgur {
+    display: block;
+    font-size: 25px;
+    cursor: pointer;
+  }
+  nav .links {
+    display: none;
+  }
+  .search input {
+    width: 100%;
+  }
+  .search #btn {
+    width: 15vw;
+    right: 2%;
+  }
+  #sidebar {
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    z-index: 99;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 250px;
+    height: 100%;
+    padding: var(--padding-md);
+    transform: translateX(100%);
+    transition: transform 0.4s ease; /* ← ye add karo */
+  }
+  #sidebar.open {
+    transform: translateX(0);
+  }
+  #sidebar .route {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  #sidebar .new {
+    top: 20px;
+    font-size: 30px;
+    color: black;
+    cursor: pointer;
+  }
+  #sidebar .route a {
+    color: orange;
+    text-decoration: none;
+  }
+
+  #section2 #card-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    padding: 5px;
+
+    row-gap: 10px;
+  }
+
+  #card-container .card {
+    height: 180px;
+    width: 100%;
+  }
+  #card-container .card .upper img {
+    width: 50%;
+  }
+  #card-container .card .upper {
+    border-bottom-right-radius: 80px;
+  }
+
+  #section3 #banner {
+    height: 30%;
+  }
+  #section4 #destination-container {
+    display: grid;
+    grid-template-columns: repeat(2, 2fr); /* ← auto fit */
+    padding: 10px;
+  }
+  #section4 #destination-container .card {
+    height: 250px;
+  }
+  #section4 #destination-container .card .title {
+    font-size: 15px;
+  }
+  #section5 {
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* background: red; */
+  }
+
+  #section5 #contact .contactform {
+    width: 100%;
+    height: 100%;
+    /* background: #f1f1f1; */
+    flex-direction: column;
+  }
+  #section5 #contact .contactform .left {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+  #section5 #contact .contactform .left p {
+    text-align: center;
+  }
+  #section5 #contact .contactform .right {
+    width: 100%;
+    padding: 10px;
+  }
+  #section5 #contact .contactform .right .form {
+    margin-top: 50px;
+  }
+  #section6 {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  #section6 #trip-cards {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* margin-bottom: 20px; */
+  }
+  #section6 #trip-cards .itenary {
+    width: 200px;
+    height: 200px;
+  }
+   #section6 #trip-cards .itenary h2{
+    font-size: 15px;
+   }
+  #section7 #reviews {
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  /* Video goes full width on top */
+  #section7 #reviews #right {
+    width: 100%;
+    height: 220px;
+    border-radius: 10px;
+    order: -1;
+  }
+     #section6 #trip-cards .itenary h5{
+        font-size: 10px;
+     }
+
+
+  /* Cards become a horizontal swipe slider */
+  #section7 #reviews #left {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    overflow-x: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 12px;
+    padding: 12px;
+    scrollbar-width: none;
+  }
+
+  #section7 #reviews #left::-webkit-scrollbar {
+    display: none;
+  }
+
+  #section7 #reviews #left .reviewbox {
+    min-width: 80%;
+    scroll-snap-align: start;
+    flex-shrink: 0;
+  }
+}
