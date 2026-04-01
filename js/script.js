@@ -1,4 +1,4 @@
-const locomotiveScroll = new LocomotiveScroll();
+// const locomotiveScroll = new LocomotiveScroll();
 
 const slide = document.querySelectorAll(".slide");
 const title = document.querySelector("#title");

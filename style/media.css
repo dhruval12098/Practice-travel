@@ -168,4 +168,16 @@
     scroll-snap-align: start;
     flex-shrink: 0;
   }
+  #footer{
+    min-height: auto;
+    height: auto;
+  }
+  #footer .footer-main{
+    margin-top: 300px;
+    flex-direction: column;
+    min-height: unset;
+    overflow: visible;
+    height: auto;
+    
+  }
 }
